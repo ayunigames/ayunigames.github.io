@@ -1,3 +1,7 @@
+---
+permalink: /studio.html
+---
+
 # 아유니게임즈
 
 참마수련(Chamma Training: Yokai Slayer) 개발사
