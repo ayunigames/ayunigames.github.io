@@ -1,0 +1,91 @@
+.story-page {
+  background: radial-gradient(ellipse at 70% 0, #271317, transparent 65%);
+}
+
+.story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 4.25rem);
+  align-items: start;
+}
+
+.story-heading {
+  margin: .5rem 0 .85rem;
+  color: #fff0d5;
+  font: 800 clamp(2.15rem, 4vw, 4.2rem)/1.15 var(--serif);
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.story-image {
+  margin: 0;
+}
+
+.story-image img {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.story-image figcaption,
+.story-intro {
+  color: var(--muted);
+}
+
+.story-image figcaption {
+  margin-top: .55rem;
+  font-size: .83rem;
+}
+
+.story-choices {
+  display: grid;
+  gap: .65rem;
+  margin-top: 1.35rem;
+}
+
+.story-choice {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.story-choice summary {
+  min-height: 46px;
+  padding: .75rem .9rem;
+  border-radius: inherit;
+  color: var(--gold-light);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.story-choice summary:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+.story-choice p {
+  padding: 0 .9rem .9rem;
+  color: var(--text);
+}
+
+.story-download .download-inner {
+  flex-wrap: wrap;
+}
+
+.story-download .hero-note {
+  margin-top: .55rem;
+}
+
+.story-guide-link {
+  margin-top: 1.1rem;
+  display: inline-block;
+}
+
+@media (max-width: 840px) {
+  .story-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .story-page.section {
+    padding-block: 2rem 3rem;
+  }
+}
