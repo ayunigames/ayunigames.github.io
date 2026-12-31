@@ -65,6 +65,8 @@ h3 { font-size: clamp(1.09rem, 2vw, 1.42rem); line-height: 1.35; }
 .feature-media { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; }
 .feature-copy { padding: 1.12rem 1.1rem 1.25rem; }
 .feature-copy p { margin-top: .4rem; color: var(--muted); font-size: .92rem; }
+.story-feature-link { display: inline-block; margin-top: .85rem; color: var(--gold-light); font-weight: 750; }
+.story-feature-link:hover { text-decoration: underline; text-underline-offset: .22em; }
 
 .trailer-section { background: #140e13; border-block: 1px solid var(--line); }
 .trailer-grid { display: grid; grid-template-columns: minmax(240px,.75fr) minmax(0,1.4fr); align-items: center; gap: clamp(1.5rem,5vw,5rem); }
