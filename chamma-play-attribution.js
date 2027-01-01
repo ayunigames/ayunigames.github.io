@@ -6,6 +6,7 @@
     { path: '/', language: 'ko', country: 'KR', source: 'hzmz', medium: 'directory', campaign: 'mobile_catalog_kr' },
     { path: '/chamma-ja.html', language: 'ja', country: 'JP', source: 'app_yokocho', medium: 'community', campaign: 'mobile_catalog_jp' },
     { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'aisland', medium: 'community', campaign: 'mobile_catalog_tw' },
+    { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'indie_hackers_taiwan', medium: 'community', campaign: 'feedback_listing_tw' },
     { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'rankbid', medium: 'directory', campaign: 'mobile_catalog_tw' },
     { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'vibecoding_tw', medium: 'directory', campaign: 'mobile_discovery_tw' },
     { path: '/chamma-guide-ko.html', language: 'ko', country: 'KR', source: 'vibecrew', medium: 'community', campaign: 'first_boss_guide_kr' },
