@@ -1,4 +1,6 @@
 (() => {
+  const playStoreDetails = 'https://play.google.com/store/apps/details';
+  const appId = 'com.chamma.training';
   const routes = [
     { path: '/', language: 'ko', country: 'KR', source: 'bokki', medium: 'directory', campaign: 'official_home_kr' },
     { path: '/', language: 'ko', country: 'KR', source: 'hzmz', medium: 'directory', campaign: 'mobile_catalog_kr' },
@@ -23,28 +25,51 @@
   const sources = received.getAll('utm_source');
   const media = received.getAll('utm_medium');
   const campaigns = received.getAll('utm_campaign');
-  if (sources.length !== 1 || media.length !== 1 || campaigns.length !== 1) return;
+  const route = sources.length === 1 && media.length === 1 && campaigns.length === 1
+    ? routes.find(({ path, source, medium, campaign }) => (
+      path === window.location.pathname && source === sources[0] && medium === media[0] && campaign === campaigns[0]
+    ))
+    : undefined;
 
-  const route = routes.find(({ path, source, medium, campaign }) => (
-    path === window.location.pathname && source === sources[0] && medium === media[0] && campaign === campaigns[0]
-  ));
-  if (!route) return;
+  if (route) {
+    const campaign = {
+      utm_source: route.source,
+      utm_medium: route.medium,
+      utm_campaign: route.campaign,
+    };
+    const store = new URL(playStoreDetails);
+    store.search = new URLSearchParams({
+      id: appId,
+      hl: route.language,
+      gl: route.country,
+      ...campaign,
+      referrer: new URLSearchParams(campaign).toString(),
+    }).toString();
 
-  const campaign = {
-    utm_source: route.source,
-    utm_medium: route.medium,
-    utm_campaign: route.campaign,
-  };
-  const store = new URL('https://play.google.com/store/apps/details');
-  store.search = new URLSearchParams({
-    id: 'com.chamma.training',
-    hl: route.language,
-    gl: route.country,
-    ...campaign,
-    referrer: new URLSearchParams(campaign).toString(),
-  }).toString();
+    for (const link of document.querySelectorAll('a[data-play-attribution]')) {
+      link.href = store.href;
+    }
+  }
 
-  for (const link of document.querySelectorAll('a[data-play-attribution]')) {
+  for (const link of document.querySelectorAll(`a[href^="${playStoreDetails}?"]`)) {
+    const store = new URL(link.href);
+    const params = store.searchParams;
+    if (params.has('referrer') || params.get('id') !== appId) continue;
+
+    const keys = [...params.keys()];
+    if (new Set(keys).size !== keys.length) continue;
+
+    const source = params.get('utm_source');
+    const medium = params.get('utm_medium');
+    const campaign = params.get('utm_campaign');
+    if (source !== 'ayunigames_website' || medium !== 'organic' ||
+      !campaign || !/^[a-z0-9]+(?:_[a-z0-9]+)*$/.test(campaign)) continue;
+
+    params.set('referrer', new URLSearchParams({
+      utm_source: source,
+      utm_medium: medium,
+      utm_campaign: campaign,
+    }).toString());
     link.href = store.href;
   }
 })();
