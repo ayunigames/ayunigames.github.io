@@ -49,6 +49,18 @@
         <p class="eyebrow">2D 픽셀 방치형 RPG</p>
         <h1 id="game-title">참마수련 키우기</h1>
         <p class="hero-message"><strong>붉은 달이 뜨면, 검을 뽑아라.</strong><br>요괴가 몰려오는 밤, 신참 검사로 마을을 지키세요. 검술을 익히고 동료와 수호령을 모아 다섯째 밤의 첫 우두머리에게 도전하세요.</p>
+        <p class="locale-prompt" id="locale-jp" hidden><a href="/chamma-ja.html?utm_source=ayunigames_website&amp;utm_medium=internal&amp;utm_campaign=locale_hint_jp" lang="ja" hreflang="ja-JP">日本語で見る</a></p>
+        <p class="locale-prompt" id="locale-tw" hidden><a href="/chamma-zh-hant.html?utm_source=ayunigames_website&amp;utm_medium=internal&amp;utm_campaign=locale_hint_tw" lang="zh-Hant" hreflang="zh-Hant-TW">查看繁體中文版</a></p>
+        <script>
+          (() => {
+            const language = navigator.language.toLowerCase();
+            if (language === 'ja' || language.startsWith('ja-')) {
+              document.getElementById('locale-jp').hidden = false;
+            } else if (['zh-tw', 'zh-hant-tw', 'zh-hant'].includes(language)) {
+              document.getElementById('locale-tw').hidden = false;
+            }
+          })();
+        </script>
         <div class="store-actions">
           <a class="store-button play" data-play-attribution href="https://play.google.com/store/apps/details?id=com.chamma.training&amp;hl=ko&amp;gl=KR&amp;utm_source=ayunigames_website&amp;utm_medium=organic&amp;utm_campaign=homepage_kr"><span class="store-word">Google Play</span><span class="store-arrow" aria-hidden="true">↗</span></a>
           <a class="store-button apple" href="https://apps.apple.com/kr/app/id6847662413"><span class="store-word">App Store</span><span class="store-arrow" aria-hidden="true">↗</span></a>
