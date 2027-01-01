@@ -98,6 +98,18 @@
   margin-top: 1rem;
 }
 
+.guardian-gallery .feature-media {
+  height: clamp(8rem, 18vw, 11rem);
+  aspect-ratio: auto;
+  padding: 1rem;
+  object-fit: contain;
+  background: radial-gradient(circle, #403021, transparent 72%);
+}
+
+.guardian-gallery .feature-copy h2 {
+  font: 700 clamp(1.1rem, 2.1vw, 1.45rem)/1.3 var(--sans);
+}
+
 .story-download .download-inner {
   flex-wrap: wrap;
 }
