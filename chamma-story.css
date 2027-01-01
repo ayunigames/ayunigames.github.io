@@ -83,6 +83,21 @@
   min-height: 44px;
 }
 
+.world-story .story-lore {
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.world-story .story-lore h2 {
+  margin-bottom: .35rem;
+  color: var(--gold-light);
+  font-size: clamp(1.2rem, 2.25vw, 1.65rem);
+}
+
+.world-story .story-lore-links {
+  margin-top: 1rem;
+}
+
 .story-download .download-inner {
   flex-wrap: wrap;
 }
