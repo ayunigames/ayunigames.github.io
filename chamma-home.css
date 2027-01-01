@@ -46,6 +46,7 @@ h3 { font-size: clamp(1.09rem, 2vw, 1.42rem); line-height: 1.35; }
 .hero h1 { max-width: 850px; margin: .6rem 0 .9rem; color: #fff0d5; font: 850 clamp(3rem, 5.9vw, 6rem)/1.05 var(--serif); letter-spacing: -.075em; text-shadow: 0 .07em .19em #0d0508; }
 .hero h1 .subtitle { display: block; margin-top: .5em; color: #ffdfaa; font: 750 .33em/1.35 var(--sans); letter-spacing: -.035em; }
 .hero-message { max-width: 35rem; margin-top: 1rem; color: #f1dfd4; font-size: clamp(1rem, 2.2vw, 1.19rem); line-height: 1.75; text-shadow: 0 1px 8px #0d0508; }
+.locale-prompt a { min-height: 44px; display: inline-flex; align-items: center; color: var(--gold-light); text-decoration: underline; text-underline-offset: .22em; }
 .store-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2rem; }
 .store-button { min-height: 55px; padding: .64rem 1.05rem; display: inline-flex; align-items: center; justify-content: center; gap: .65rem; border: 1px solid rgba(250,208,141,.43); border-radius: 8px; font: 750 .99rem/1.2 var(--sans); transition: background-color .2s, border-color .2s; }
 .store-button .store-word { white-space: nowrap; }
