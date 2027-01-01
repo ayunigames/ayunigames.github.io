@@ -67,6 +67,22 @@
   color: var(--text);
 }
 
+.story-lore {
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.story-lore-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.15rem;
+}
+
+.story-lore-links .section-link {
+  min-height: 44px;
+}
+
 .story-download .download-inner {
   flex-wrap: wrap;
 }
