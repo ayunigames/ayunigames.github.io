@@ -12,6 +12,10 @@
     { path: '/chamma-idle-faq-ko.html', language: 'ko', country: 'KR', source: 'dreamboat', medium: 'devlog', campaign: 'idle_hunt_faq_kr' },
     { path: '/chamma-idle-faq-ko.html', language: 'ko', country: 'KR', source: 'naver_cafe', medium: 'community', campaign: 'idle_hunt_faq_kr' },
     { path: '/chamma-idle-faq-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'yapi_flow', medium: 'community', campaign: 'idle_ui_verification_tw' },
+    { path: '/chamma-chorong-ko.html', language: 'ko', country: 'KR', source: 'naver_cafe', medium: 'owned', campaign: 'chorong_character_kr' },
+    { path: '/chamma-narae-ko.html', language: 'ko', country: 'KR', source: 'naver_cafe', medium: 'owned', campaign: 'narae_character_kr' },
+    { path: '/chamma-story-ko.html', language: 'ko', country: 'KR', source: 'somusoft', medium: 'devlog', campaign: 'webtoon_combat_kr' },
+    { path: '/chamma-world-ko.html', language: 'ko', country: 'KR', source: 'naver_cafe', medium: 'owned', campaign: 'world_prologue_kr' },
   ];
   const received = new URLSearchParams(window.location.search);
   const sources = received.getAll('utm_source');
