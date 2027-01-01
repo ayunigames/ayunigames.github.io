@@ -5,6 +5,7 @@
     { path: '/chamma-ja.html', language: 'ja', country: 'JP', source: 'app_yokocho', medium: 'community', campaign: 'mobile_catalog_jp' },
     { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'aisland', medium: 'community', campaign: 'mobile_catalog_tw' },
     { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'rankbid', medium: 'directory', campaign: 'mobile_catalog_tw' },
+    { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'vibecoding_tw', medium: 'directory', campaign: 'mobile_discovery_tw' },
     { path: '/chamma-guide-ko.html', language: 'ko', country: 'KR', source: 'vibecrew', medium: 'community', campaign: 'first_boss_guide_kr' },
     { path: '/chamma-guide-ja.html', language: 'ja', country: 'JP', source: 'indielift', medium: 'directory', campaign: 'first_boss_guide_jp' },
     { path: '/chamma-idle-faq-ko.html', language: 'ko', country: 'KR', source: 'dreamboat', medium: 'devlog', campaign: 'idle_hunt_faq_kr' },
