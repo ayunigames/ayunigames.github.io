@@ -8,6 +8,7 @@
   <meta name="description" content="참마수련 키우기 공식 홈페이지. 붉은 달 아래 시작되는 프롤로그, 동료·수호령과 웹툰, 공식 아트워크와 보도자료를 만나보세요.">
   <link rel="canonical" href="https://ayunigames.github.io/">
   <link rel="alternate" hreflang="ko-KR" href="https://ayunigames.github.io/">
+  <link rel="alternate" hreflang="en-US" href="https://ayunigames.github.io/chamma-en.html">
   <link rel="alternate" hreflang="ja-JP" href="https://ayunigames.github.io/chamma-ja.html">
   <link rel="alternate" hreflang="zh-Hant-TW" href="https://ayunigames.github.io/chamma-zh-hant.html">
   <link rel="alternate" hreflang="x-default" href="https://ayunigames.github.io/">
@@ -32,6 +33,7 @@
       </nav>
       <nav class="locale" aria-label="언어 선택">
         <a href="/" lang="ko-KR" hreflang="ko-KR" aria-current="page">한국어</a>
+        <a href="/chamma-en.html" lang="en-US" hreflang="en-US">English</a>
         <a href="/chamma-ja.html" lang="ja-JP" hreflang="ja-JP">日本語</a>
         <a href="/chamma-zh-hant.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">繁體中文</a>
       </nav>
@@ -49,12 +51,15 @@
         <p class="eyebrow">2D 픽셀 방치형 RPG</p>
         <h1 id="game-title">참마수련 키우기</h1>
         <p class="hero-message"><strong>붉은 달이 뜨면, 검을 뽑아라.</strong><br>요괴가 몰려오는 밤, 신참 검사로 마을을 지키세요. 검술을 익히고 동료와 수호령을 모아 다섯째 밤의 첫 우두머리에게 도전하세요.</p>
+        <p class="locale-prompt" id="locale-us" hidden><a href="/chamma-en.html" lang="en-US" hreflang="en-US">View in English</a></p>
         <p class="locale-prompt" id="locale-jp" hidden><a href="/chamma-ja.html?utm_source=ayunigames_website&amp;utm_medium=internal&amp;utm_campaign=locale_hint_jp" lang="ja" hreflang="ja-JP">日本語で見る</a></p>
         <p class="locale-prompt" id="locale-tw" hidden><a href="/chamma-zh-hant.html?utm_source=ayunigames_website&amp;utm_medium=internal&amp;utm_campaign=locale_hint_tw" lang="zh-Hant" hreflang="zh-Hant-TW">查看繁體中文版</a></p>
         <script>
           (() => {
             const language = navigator.language.toLowerCase();
-            if (language === 'ja' || language.startsWith('ja-')) {
+            if (language === 'en' || language.startsWith('en-')) {
+              document.getElementById('locale-us').hidden = false;
+            } else if (language === 'ja' || language.startsWith('ja-')) {
               document.getElementById('locale-jp').hidden = false;
             } else if (['zh-tw', 'zh-hant-tw', 'zh-hant'].includes(language)) {
               document.getElementById('locale-tw').hidden = false;
