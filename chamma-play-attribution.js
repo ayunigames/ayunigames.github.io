@@ -7,6 +7,8 @@
     { path: '/chamma-en.html', language: 'en', country: 'US', source: 'get_indie_apps', medium: 'directory', campaign: 'official_home_us' },
     { path: '/chamma-en.html', language: 'en', country: 'US', source: 'gamehavn', medium: 'directory', campaign: 'official_home_us' },
     { path: '/chamma-en.html', language: 'en', country: 'US', source: 'naver_cafe', medium: 'owned', campaign: 'english_home_notice_kr' },
+    { path: '/chamma-narae-en.html', language: 'en', country: 'US', source: 'naver_cafe', medium: 'owned', campaign: 'english_narae_notice_kr' },
+    { path: '/chamma-guardians-en.html', language: 'en', country: 'US', source: 'naver_cafe', medium: 'owned', campaign: 'english_guardians_notice_kr' },
     { path: '/chamma-ja.html', language: 'ja', country: 'JP', source: 'ayunigames_website', medium: 'internal', campaign: 'locale_hint_jp' },
     { path: '/chamma-zh-hant.html', language: 'zh_TW', country: 'TW', source: 'ayunigames_website', medium: 'internal', campaign: 'locale_hint_tw' },
     { path: '/chamma-ja.html', language: 'ja', country: 'JP', source: 'app_yokocho', medium: 'community', campaign: 'mobile_catalog_jp' },
