@@ -6,6 +6,7 @@
     { path: '/', language: 'ko', country: 'KR', source: 'hzmz', medium: 'directory', campaign: 'mobile_catalog_kr' },
     { path: '/chamma-en.html', language: 'en', country: 'US', source: 'get_indie_apps', medium: 'directory', campaign: 'official_home_us' },
     { path: '/chamma-en.html', language: 'en', country: 'US', source: 'gamehavn', medium: 'directory', campaign: 'official_home_us' },
+    { path: '/chamma-en.html', language: 'en', country: 'US', source: 'pixelpicked', medium: 'directory', campaign: 'official_home_us' },
     { path: '/chamma-en.html', language: 'en', country: 'US', source: 'naver_cafe', medium: 'owned', campaign: 'english_home_notice_kr' },
     { path: '/chamma-narae-en.html', language: 'en', country: 'US', source: 'naver_cafe', medium: 'owned', campaign: 'english_narae_notice_kr' },
     { path: '/chamma-guardians-en.html', language: 'en', country: 'US', source: 'naver_cafe', medium: 'owned', campaign: 'english_guardians_notice_kr' },
